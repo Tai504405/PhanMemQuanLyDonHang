@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5925315b5df3463bb7cb3d722fb815d7" Name="Diagram1" ZoomLevel="64">
+        <EntityTypeShape EntityType="BanQuanAoModel.ChiTietDonHang" Width="1.5" PointX="2.625" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.DonHang" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.HoaDonNhap" Width="1.5" PointX="4.5" PointY="7.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.KhachHang" Width="1.5" PointX="6" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.KhoHang" Width="1.5" PointX="2.5" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.NhaCungCap" Width="1.5" PointX="6.5" PointY="7.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.NhanVien" Width="1.5" PointX="0.75" PointY="4.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.SanPham" Width="1.5" PointX="2.5" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.TaiKhoan" Width="1.5" PointX="0.75" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.TheLoai" Width="1.5" PointX="5.375" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BanQuanAoModel.ChiTietHDN" Width="1.5" PointX="4.5" PointY="4.25" IsExpanded="true" />
+        <AssociationConnector Association="BanQuanAoModel.FK__ChiTietDon__MaDH__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="BanQuanAoModel.FK__ChiTietDon__MaSP__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="BanQuanAoModel.FK__DonHang__MaNV__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="BanQuanAoModel.FK__ChiTietHD__MaHDN__4BAC3F29" ManuallyRouted="false" />
+        <AssociationConnector Association="BanQuanAoModel.FK__HoaDonNha__MaNCC__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="BanQuanAoModel.FK__KhoHang__MaSP__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="BanQuanAoModel.FK__NhanVien__Tentk__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="BanQuanAoModel.FK__ChiTietHDN__MaSP__4CA06362" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
